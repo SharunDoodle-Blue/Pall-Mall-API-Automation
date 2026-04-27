@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web Automation Framework Suite" parallel="tests" thread-count="2" verbose="2">
+    
+    <test name="Cucumber Tests">
+        <classes>
+            <!-- This path points to your Cucumber TestNG Runner class -->
+            <class name="com.framework.runner.TestNGTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
